@@ -1,5 +1,7 @@
 {
-  "version": "1.4.1",
-  "url": "https://raw.githubusercontent.com/avegadev/Velum/main/paquetes/",
-  "notes": "Velum 1.4.1: se actualiza sin reinstalar."
+  "version": "1.4.2",
+  "url": "https://raw.githubusercontent.com/avegadev/Velum/main/paquetes/Velum-1.4.2.velumup",
+  "size": 235552,
+  "sha256": "b1b653ce75f198742cf768e8d2fdcf65379f18d8f3f98ff3869cf5f29ac54b30",
+  "notes": "Velum 1.4.2: los paquetes de actualización ahora van cifrados."
 }
